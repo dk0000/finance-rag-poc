@@ -1,0 +1,32 @@
+# requirements.txt
+# Finance RAG POC - Python Dependencies
+# Requires Python 3.10+
+
+# Web Framework
+fastapi>=0.115.0
+uvicorn>=0.32.0
+python-multipart>=0.0.18
+
+# Data & Database
+requests>=2.32.0
+numpy>=2.0.0
+
+# Finance Data
+yfinance>=0.2.48
+pandas>=2.2.0
+
+# LLM & Embeddings
+anthropic>=0.42.0
+ollama>=0.4.0
+
+# Utilities
+python-dotenv>=1.0.1
+pydantic>=2.10.0
+python-dateutil>=2.9.0
+
+# HTTP client
+httpx>=0.28.0
+
+# Testing
+pytest>=8.0.0
+pytest-asyncio>=0.24.0
